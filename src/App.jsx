@@ -242,6 +242,13 @@ function TaskDetail() {
           <p>Status: {task.done ? 'Completed' : 'Not completed'}</p>
           <p>Due date: {task.due_date || 'No due date'}</p>
 
+          <button
+            type="button"
+            onClick={() => navigate(`/tasks/${id}/edit`)}
+          >
+            Edit task
+          </button>
+
           <button type="button" onClick={handleDeleteClick}>
             Delete task
           </button>
